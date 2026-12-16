@@ -1,0 +1,9 @@
+model_name: "allenai/scibert_scivocab_cased"
+tokenizer_name: "allenai/scibert_scivocab_cased"
+language: "en"
+expected_issue: "Модель обучена на английском языке (scientific corpora). На русском тексте ожидается низкое качество (особенно на подтокенизации кириллицы), что подтверждает необходимость RuBERT."
+seed: 42
+max_length: 128
+batch_size: 16
+learning_rate: 2e-5
+num_epochs: 3
